@@ -1,6 +1,6 @@
 # Worthless Check
 
-Private source repository for the configurable Windows check-management application. Current release: **1.0.0-rc66**.
+Public source repository for the configurable Windows check-management application. Current release: **1.0.0-rc66**.
 
 The application supports separate office workspaces, case entry, payment allocation, receipt generation/reprints, reporting, named Staff/Administrator accounts and SQLite backups. rc63 permits Staff to create new cases and record payments while preserving Administrator restrictions on existing-record edits, other master-record creation, settings, users and reconciliation.
 
